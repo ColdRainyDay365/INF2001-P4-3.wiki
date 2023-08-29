@@ -2,6 +2,14 @@ The aim of this project is to develop a web-based app for airline pilots to mana
 
 We aim to employ good communication, software engineering techniques, and good project management that we will be taught during the course of this module to address any complication that might arise.
 
+** Member roles **
+Team Lead - Jason
+Full Stack developer - Sujan
+Front End developer - Amabel
+Back End developer - Tan yu
+QA engineer - Ying Ee
+UI/UX designer - Vivian
+
 **Week 1 Updates**
 1. Slack channel set up
 2. GitHub repository and project board set up
