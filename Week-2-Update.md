@@ -4,3 +4,6 @@ Todo:
 1) Email questions about requirements before the physical meeting
 2) Finish the author use case diagram
 3) Prepare the questions for physical meeting
+
+Reference links 
+Use Case Diagram: https://lucid.app/lucidchart/8fb7f50d-5d6c-41b3-ae24-5bcc6fc8c351/edit?viewport_loc=-2754%2C-6838%2C4664%2C2308%2C0_0&invitationId=inv_6595fd8b-ffe4-4142-9052-f14816de0148
